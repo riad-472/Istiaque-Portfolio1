@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Istiaque Ahmed Riad — Software Engineer</title>
+<meta name="description" content="Portfolio of Istiaque Ahmed Riad — Software Engineering student at Daffodil International University, building full-stack web applications and exploring cybersecurity.">
+<meta name="keywords" content="Istiaque Ahmed Riad, software engineer, full stack developer, web developer, Daffodil International University, Bangladesh developer portfolio">
+<meta name="author" content="Istiaque Ahmed Riad">
+<link rel="canonical" href="https://riad-472.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Istiaque Ahmed Riad — Software Engineer">
+<meta property="og:description" content="Software Engineering student building full-stack web apps and exploring cybersecurity.">
+<meta property="og:image" content="assets/images/profile.jpg">
+<meta property="og:url" content="https://riad-472.github.io/">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Istiaque Ahmed Riad — Software Engineer">
+<meta name="twitter:description" content="Software Engineering student building full-stack web apps and exploring cybersecurity.">
+<meta name="twitter:image" content="assets/images/profile.jpg">
+
+<link rel="icon" href="assets/icons/favicon.ico">
+<link rel="manifest" href="manifest.json">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.17.0/devicon.min.css">
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader">
+  <div class="loader-chip"><span>IR</span></div>
+  <div class="loader-text">BOOTING PORTFOLIO<span class="dot">_</span></div>
+</div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div id="scroll-progress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand"><span class="bracket">&lt;</span>Istiaque Ahmed<span class="bracket">/&gt;</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#blog">Blog</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+        <span class="knob"><i class="fa-solid fa-bolt" style="font-size:9px;"></i></span>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div id="particles-js"></div>
+  <div class="mouse-glow"></div>
+  <div class="hero-portrait">
+    <img src="assets/images/profile.jpg" alt="Istiaque Ahmed Riad" data-modal-img="assets/images/profile.jpg">
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span class="pulse"></span> AVAILABLE FOR INTERNSHIP / JUNIOR ROLES</div>
+      <h1 class="hero-title">Hi, I'm <span class="accent">Istiaque Ahmed Riad</span></h1>
+      <div class="hero-role"><span id="typing-target"></span><span class="cursor-char">|</span></div>
+      <p class="hero-desc">Software Engineering student who enjoys building responsive, user-friendly web applications — and digging into how systems can be made more secure along the way.</p>
+      <div class="hero-cta">
+        <a href="assets/resume/Istiaque_Ahmed_Riad_CV.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-paper-plane"></i> Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/riad-472" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/istiaque-ahmed-riad-1942b9426" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/share/1BmPaQW7aC/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/8801647368286" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/riad_c_8282" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>SCROLL</span><span class="line"></span></div>
+
+  <div class="hero-tech-marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <div class="marquee-item"><i class="devicon-html5-plain colored"></i>HTML5</div>
+        <div class="marquee-item"><i class="devicon-css3-plain colored"></i>CSS3</div>
+        <div class="marquee-item"><i class="devicon-javascript-plain colored"></i>JavaScript</div>
+        <div class="marquee-item"><i class="devicon-bootstrap-plain colored"></i>Bootstrap</div>
+        <div class="marquee-item"><i class="devicon-c-plain colored"></i>C</div>
+        <div class="marquee-item"><i class="devicon-cplusplus-plain colored"></i>C++</div>
+        <div class="marquee-item"><i class="devicon-java-plain colored"></i>Java</div>
+        <div class="marquee-item"><i class="devicon-python-plain colored"></i>Python</div>
+        <div class="marquee-item"><i class="devicon-mysql-plain colored"></i>MySQL</div>
+        <div class="marquee-item"><i class="devicon-git-plain colored"></i>Git</div>
+        <div class="marquee-item"><i class="devicon-github-original"></i>GitHub</div>
+        <div class="marquee-item"><i class="devicon-vscode-plain colored"></i>VS Code</div>
+      </div>
+      <div class="marquee-group">
+        <div class="marquee-item"><i class="devicon-html5-plain colored"></i>HTML5</div>
+        <div class="marquee-item"><i class="devicon-css3-plain colored"></i>CSS3</div>
+        <div class="marquee-item"><i class="devicon-javascript-plain colored"></i>JavaScript</div>
+        <div class="marquee-item"><i class="devicon-bootstrap-plain colored"></i>Bootstrap</div>
+        <div class="marquee-item"><i class="devicon-c-plain colored"></i>C</div>
+        <div class="marquee-item"><i class="devicon-cplusplus-plain colored"></i>C++</div>
+        <div class="marquee-item"><i class="devicon-java-plain colored"></i>Java</div>
+        <div class="marquee-item"><i class="devicon-python-plain colored"></i>Python</div>
+        <div class="marquee-item"><i class="devicon-mysql-plain colored"></i>MySQL</div>
+        <div class="marquee-item"><i class="devicon-git-plain colored"></i>Git</div>
+        <div class="marquee-item"><i class="devicon-github-original"></i>GitHub</div>
+        <div class="marquee-item"><i class="devicon-vscode-plain colored"></i>VS Code</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">A little about me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I am a Software Engineering student with a strong passion for software development, problem-solving, and modern web technologies. I enjoy building responsive and user-friendly applications while continuously improving my programming and development skills.</p>
+        <p>I am always eager to learn new technologies, collaborate on innovative projects, and create solutions that make a real-world impact. My goal is to become a skilled full-stack software engineer and contribute to the tech industry through creativity and innovation.</p>
+        <div class="about-meta">
+          <div><span>Email</span><strong>ahmed242-35-472@diu.edu.bd</strong></div>
+          <div><span>Phone</span><strong>+880 1647-368286</strong></div>
+          <div><span>Location</span><strong>Dhaka, Bangladesh</strong></div>
+          <div><span>Languages</span><strong>Bangla, English</strong></div>
+        </div>
+      </div>
+      <div class="reveal about-side" data-delay="1">
+        <div class="about-photo-frame">
+          <img src="assets/images/profile2.jpg" alt="Istiaque Ahmed Riad" data-modal-img="assets/images/profile2.jpg">
+        </div>
+      </div>
+    </div>
+
+    <div class="about-stats-grid reveal" data-delay="2">
+      <div class="about-stat-card">
+        <div class="about-stat-num">10+</div>
+        <div class="about-stat-label">Projects</div>
+      </div>
+      <div class="about-stat-card">
+        <div class="about-stat-num">15+</div>
+        <div class="about-stat-label">Technologies</div>
+      </div>
+      <div class="about-stat-card">
+        <div class="about-stat-num">5+</div>
+        <div class="about-stat-label">Certificates</div>
+      </div>
+      <div class="about-stat-card">
+        <div class="about-stat-num">3+</div>
+        <div class="about-stat-label">Years Learning</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ TIMELINE (full, incl. SSC + achievements) ============ -->
+<section class="section" id="timeline" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Education &amp; Experience</h2>
+      <p class="section-sub">The path so far — academics, internship, and recognitions along the way.</p>
+    </div>
+    <div class="reveal">
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-period">2024</div>
+          <div class="timeline-title">National Merit Scholar (Commended Student)</div>
+          <div class="timeline-org">Daffodil International University</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">2024 — Present</div>
+          <div class="timeline-title">B.Sc. (Honors) in Software Engineering</div>
+          <div class="timeline-org">Daffodil International University, Dhaka</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">Mar 2023 — Present</div>
+          <div class="timeline-title">Software Engineer Intern</div>
+          <div class="timeline-org">INTERK Software Solutions — assisted with system security &amp; data protection, built and tested applications in Java and Python</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">2021 — 2023</div>
+          <div class="timeline-title">Higher Secondary Certificate (HSC)</div>
+          <div class="timeline-org">Milestone College, Dhaka Board</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">2018 — 2020</div>
+          <div class="timeline-title">Secondary School Certificate (SSC)</div>
+          <div class="timeline-org">Milestone College, Dhaka Board</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LATEST NEWS ============ -->
+<section class="section" id="latest-news">
+  <div class="container">
+    <div class="news-block reveal">
+      <h3 style="font-size:var(--fs-lg); margin-bottom:0.4rem;">Latest News</h3>
+      <p class="section-sub" style="margin-bottom:1.2rem;">Recent activities and achievements</p>
+      <div class="news-grid">
+        <div class="news-card">
+          <span class="news-badge">July 2026</span>
+          <h4>Portfolio Website Launched</h4>
+          <p>Designed and deployed this personal portfolio site from scratch.</p>
+        </div>
+        <div class="news-card">
+          <span class="news-badge">April 2024</span>
+          <h4>National Merit Scholar</h4>
+          <p>Recognized as a Commended Student at Daffodil International University.</p>
+        </div>
+        <div class="news-card">
+          <span class="news-badge">March 2026</span>
+          <h4>Executive Member</h4>
+          <p>Selected as an Executive Member of Art of Living Social Work.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">What I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h4>Programming</h4>
+        <div class="skill-row"><div class="skill-row-label"><span>C</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>C++</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>Java</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="75"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>Python</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+      </div>
+      <div class="skill-group reveal" data-delay="1">
+        <h4>Web Development</h4>
+        <div class="skill-row"><div class="skill-row-label"><span>HTML</span><span>95%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="95"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>CSS</span><span>90%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>JavaScript</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>Bootstrap</span><span>90%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+      </div>
+      <div class="skill-group reveal" data-delay="2">
+        <h4>Database</h4>
+        <div class="skill-row"><div class="skill-row-label"><span>MySQL</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+      </div>
+      <div class="skill-group reveal" data-delay="3">
+        <h4>Tools</h4>
+        <div class="skill-row"><div class="skill-row-label"><span>Git</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>GitHub</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+        <div class="skill-row"><div class="skill-row-label"><span>VS Code</span><span>90%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">Project</div>
+      <h2 class="section-title">Things I've built</h2>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="security">Security</button>
+      <button class="filter-btn" data-filter="game">Game</button>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal" data-tags="web">
+        <div class="project-tag">Web Platform</div>
+        <h3>RoadPulse — Traffic Monitoring Platform</h3>
+        <p>A platform concept for monitoring road traffic conditions, built to explore real-time data display and responsive dashboards.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="project-card reveal" data-tags="web security" data-delay="1">
+        <div class="project-tag">Final Year Project</div>
+        <h3>E-commerce Platform with Enhanced Security</h3>
+        <p>Full-stack e-commerce platform built with React, Node.js, and MySQL, with encryption and multi-factor authentication for data security.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="project-card reveal" data-tags="security" data-delay="2">
+        <div class="project-tag">Capstone Project</div>
+        <h3>Intrusion Detection System</h3>
+        <p>A system designed to identify and respond to network threats in real time, using Python and machine learning for threat analysis.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="project-card reveal" data-tags="web">
+        <div class="project-tag">Web App</div>
+        <h3>Blood Donation Camp Website</h3>
+        <p>A website to help coordinate blood donation camps — connecting donors with drives and making participation easier.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="project-card reveal" data-tags="web" data-delay="1">
+        <div class="project-tag">Management System</div>
+        <h3>Garage Service Management System</h3>
+        <p>A system for managing garage service bookings, tracking repair jobs, and organizing customer and vehicle records.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="project-card reveal" data-tags="game" data-delay="2">
+        <div class="project-tag">Mini Project</div>
+        <h3>Guess Number Game</h3>
+        <p>A small interactive number-guessing game built to practice logic building and DOM interaction fundamentals.</p>
+        <div class="project-links">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="testimonials" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Sample layout — add your own quotes</h2>
+      <p class="section-sub">This section is a template. Replace these placeholders with real feedback from professors, mentors, or teammates once you have some.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="testimonial-card reveal">
+        <p>"Add a short quote from a professor, mentor, or team lead here."</p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">?</div>
+          <div><div class="testimonial-name">Name</div><div class="testimonial-role">Role / Organization</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" data-delay="1">
+        <p>"Add a short quote from a professor, mentor, or team lead here."</p>
+        <div class="testimonial-person">
+          <div class="testimonial-avatar">?</div>
+          <div><div class="testimonial-name">Name</div><div class="testimonial-role">Role / Organization</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Notes &amp; writing</h2>
+      <p class="section-sub">Placeholder cards — swap in your own posts as you write them.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card reveal">
+        <div class="blog-card-body">
+          <div class="blog-date">Draft</div>
+          <h3>Post title goes here</h3>
+          <p>Short summary of what this post covers.</p>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-delay="1">
+        <div class="blog-card-body">
+          <div class="blog-date">Draft</div>
+          <h3>Post title goes here</h3>
+          <p>Short summary of what this post covers.</p>
+        </div>
+      </div>
+      <div class="blog-card reveal" data-delay="2">
+        <div class="blog-card-body">
+          <div class="blog-date">Draft</div>
+          <h3>Post title goes here</h3>
+          <p>Short summary of what this post covers.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES / ACHIEVEMENTS ============ -->
+<section class="section" id="certificates" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Certificates</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card cert-card--doc reveal">
+        <img class="cert-thumb" src="assets/certificates/cert-web-dev-chatgpt.png" alt="Introduction to Web Development with ChatGPT certificate" data-modal-img="assets/certificates/cert-web-dev-chatgpt.png">
+        <strong style="color:var(--text-hi);">Introduction to Web Development with ChatGPT</strong>
+        <p style="margin-top:0.4rem;">Simplilearn SkillUp — 26 Jan 2026</p>
+      </div>
+
+      <div class="cert-card cert-card--doc reveal" data-delay="1">
+        <img class="cert-thumb" src="assets/certificates/cert-python-data-analysis.png" alt="Python for Data Analysis certificate" data-modal-img="assets/certificates/cert-python-data-analysis.png">
+        <strong style="color:var(--text-hi);">Python for Data Analysis</strong>
+        <p style="margin-top:0.4rem;">Simplilearn SkillUp — 22 Sep 2025</p>
+      </div>
+
+      <div class="cert-card cert-card--doc reveal" data-delay="2">
+        <img class="cert-thumb" src="assets/certificates/cert-oops-java.png" alt="OOPs in Java certificate" data-modal-img="assets/certificates/cert-oops-java.png">
+        <strong style="color:var(--text-hi);">OOPs in Java</strong>
+        <p style="margin-top:0.4rem;">Simplilearn SkillUp — 3 Apr 2026</p>
+      </div>
+
+      <div class="cert-card cert-card--doc reveal" data-delay="3">
+        <img class="cert-thumb" src="assets/certificates/cert-prompt-engineering.png" alt="Prompt Engineering for ChatGPT certificate" data-modal-img="assets/certificates/cert-prompt-engineering.png">
+        <strong style="color:var(--text-hi);">Prompt Engineering for ChatGPT</strong>
+        <p style="margin-top:0.4rem;">Great Learning — 2 Jun 2025</p>
+      </div>
+
+      <div class="cert-card reveal" data-delay="4">
+        <div class="cert-icon"><i class="fa-solid fa-plus"></i></div>
+        <strong style="color:var(--text-hi);">Add your certificate</strong>
+        <p style="margin-top:0.4rem;">Drop a new card here whenever you complete one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Common questions</h2>
+    </div>
+    <div class="reveal" style="max-width:760px;">
+      <div class="faq-item">
+        <button class="faq-q">What technologies do you work with? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Mainly HTML, CSS, JavaScript, and React on the front end, with Python, Java, and C++ for programming fundamentals, plus MySQL for databases.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are you open to internships or junior roles? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — I'm currently looking for internship and entry-level software engineering opportunities. Feel free to reach out through the contact form below.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What are you currently learning? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">I'm deepening my full-stack development skills while exploring ethical hacking and network security fundamentals.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How can I get in touch? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Use the contact form below, or reach out directly by email or through my LinkedIn / GitHub profiles linked in the header.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 class="section-title">Let's work together</h2>
+      <p class="section-sub">Have an opportunity, project, or just want to say hi? My inbox is open.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+          <div style="flex-grow:1;"><span>Email</span><strong>ahmed242-35-472@diu.edu.bd</strong></div>
+          <button class="copy-btn" data-copy="ahmed242-35-472@diu.edu.bd" aria-label="Copy email"><i class="fa-regular fa-copy"></i></button>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-phone"></i></div>
+          <div><span>Phone</span><strong>+880 1647-368286</strong></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div><span>Location</span><strong>Dhaka, Bangladesh</strong></div>
+        </div>
+        <div class="hero-socials" style="margin-top:1.5rem;">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/istiaque-ahmed-riad-1942b9426" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/share/1BmPaQW7aC/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/8801647368286" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/riad_c_8282" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <form class="reveal" id="contact-form" data-delay="1">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <div class="form-status" id="form-status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="footer-logo">Istiaque Ahmed Riad.</a>
+        <p class="footer-tagline">Software Engineering student building with AI as a development partner — one diagram, one commit at a time.</p>
+        <div class="hero-socials footer-socials">
+          <a href="https://github.com/riad-472" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/istiaque-ahmed-riad-1942b9426" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/share/1BmPaQW7aC/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/8801647368286" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#home" aria-label="Portfolio"><i class="fa-solid fa-code"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <div class="footer-links-grid">
+          <ul class="footer-links">
+            <li><a href="#home"><i class="fa-solid fa-diamond"></i> Home</a></li>
+            <li><a href="#timeline"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+            <li><a href="#projects"><i class="fa-solid fa-rocket"></i> Projects</a></li>
+            <li><a href="#contact"><i class="fa-regular fa-comment"></i> Contact</a></li>
+          </ul>
+          <ul class="footer-links">
+            <li><a href="#latest-news"><i class="fa-solid fa-diamond"></i> News &amp; Highlights</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-wrench"></i> Skills</a></li>
+            <li><a href="#certificates"><i class="fa-solid fa-award"></i> Certificates</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Get In Touch</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-envelope"></i> ahmed242-35-472@diu.edu.bd</li>
+          <li><i class="fa-solid fa-phone"></i> +880 1647-368286</li>
+          <li><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> ISTIAQUE AHMED RIAD — SOFTWARE ENGINEERING PORTFOLIO — SHEET 01/06</p>
+      <p>Designed &amp; Built with <span class="accent">&#9829;</span> using HTML, CSS &amp; JS</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BACK TO TOP ============ -->
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ============ ASK ABOUT RIAD — chat widget ============ -->
+<button id="chat-toggle">
+  <span class="dot"></span>
+  <span class="label">Ask About Riad</span>
+</button>
+
+<div id="chat-panel">
+  <div class="chat-header">
+    <div class="chat-avatar"><i class="fa-solid fa-robot"></i></div>
+    <div class="chat-header-text">
+      <strong>Ask About Riad</strong>
+      <span>Quick FAQ assistant · answers from this portfolio</span>
+    </div>
+    <button class="chat-close" id="chat-close" aria-label="Close chat">&times;</button>
+  </div>
+  <div class="chat-body" id="chat-body">
+    <div class="chat-msg bot">Hi! I'm a quick FAQ assistant for this portfolio — ask me about Riad's skills, projects, education, or how to reach him.</div>
+  </div>
+  <div class="chat-quick">
+    <button class="chat-chip" data-q="What are Riad's skills?">What are Riad's skills?</button>
+    <button class="chat-chip" data-q="What has Riad built?">What has Riad built?</button>
+    <button class="chat-chip" data-q="What's Riad's experience?">What's Riad's experience?</button>
+    <button class="chat-chip" data-q="Where does Riad study?">Where does Riad study?</button>
+  </div>
+  <form class="chat-input-row" id="chat-form">
+    <input type="text" id="chat-input" placeholder="Ask about skills, projects, experience..." autocomplete="off">
+    <button type="submit" class="chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+  </form>
+</div>
+
+<!-- ============ IMAGE MODAL ============ -->
+<div id="img-modal">
+  <button class="close-modal" aria-label="Close">&times;</button>
+  <img src="" alt="Enlarged view">
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/typing.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

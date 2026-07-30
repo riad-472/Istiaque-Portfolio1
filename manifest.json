@@ -1,0 +1,10 @@
+{
+  "name": "Istiaque Ahmed Riad — Portfolio",
+  "short_name": "Riad Portfolio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a1420",
+  "theme_color": "#e8a24c",
+  "description": "Portfolio of Istiaque Ahmed Riad, Software Engineering student.",
+  "icons": []
+}

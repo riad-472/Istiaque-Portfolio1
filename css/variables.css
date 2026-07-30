@@ -1,0 +1,83 @@
+/* ===================================================
+   ENGINEER'S BLUEPRINT — DESIGN TOKENS
+   Theme: deep blueprint navy + copper/teal circuit traces
+   =================================================== */
+
+:root {
+  /* --- Color: Dark (default) --- */
+  --bg-0: #0a1420;          /* deepest background */
+  --bg-1: #0e1c2c;          /* section background */
+  --bg-2: #12263a;          /* card / surface */
+  --bg-3: #17324a;          /* elevated surface / hover */
+  --line: rgba(232, 162, 76, 0.18);   /* blueprint grid lines */
+  --line-strong: rgba(232, 162, 76, 0.4);
+
+  --text-hi: #eaf2fb;       /* headings */
+  --text-body: #b9cbdc;     /* paragraph */
+  --text-mute: #6f8aa3;     /* captions / meta */
+
+  --copper: #e8a24c;        /* primary accent — copper trace */
+  --copper-dim: #a9722f;
+  --teal: #5fb8ad;          /* secondary accent — teal trace */
+  --teal-dim: #397069;
+  --danger: #e2725b;
+  --success: #6fc796;
+
+  /* --- Color: Light (toggle) --- */
+  --bg-0-light: #f4f7fb;
+  --bg-1-light: #ffffff;
+  --bg-2-light: #eef2f8;
+  --bg-3-light: #e2e9f2;
+  --line-light: rgba(169, 114, 47, 0.22);
+  --line-strong-light: rgba(169, 114, 47, 0.45);
+  --text-hi-light: #0e1c2c;
+  --text-body-light: #2d3f52;
+  --text-mute-light: #5b7186;
+
+  /* --- Typography --- */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2.25rem;
+  --fs-2xl: 3.25rem;
+  --fs-3xl: 4.5rem;
+
+  /* --- Layout --- */
+  --maxw: 1180px;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --trace-w: 2px;
+
+  /* --- Motion --- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.18s;
+  --dur-med: 0.4s;
+  --dur-slow: 0.9s;
+
+  /* --- Shadow / glow --- */
+  --glow-copper: 0 0 24px rgba(232, 162, 76, 0.25);
+  --glow-teal: 0 0 24px rgba(95, 184, 173, 0.25);
+  --shadow-card: 0 8px 30px rgba(2, 8, 16, 0.35);
+}
+
+/* Active token swap for light mode */
+[data-theme="light"] {
+  --bg-0: var(--bg-0-light);
+  --bg-1: var(--bg-1-light);
+  --bg-2: var(--bg-2-light);
+  --bg-3: var(--bg-3-light);
+  --line: var(--line-light);
+  --line-strong: var(--line-strong-light);
+  --text-hi: var(--text-hi-light);
+  --text-body: var(--text-body-light);
+  --text-mute: var(--text-mute-light);
+  --shadow-card: 0 8px 30px rgba(30, 50, 70, 0.12);
+}
